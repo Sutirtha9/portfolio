@@ -1,0 +1,528 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root
+{
+    --background: #000000;
+    --text: #e5e5e5;
+    --highlight: #4f46e5;
+    font-size: 1vw;
+}
+
+*
+{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+html
+{
+    scroll-behavior: smooth;
+}
+body
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+    background: var(--background);
+    overflow-x: hidden;
+    color: var(--text);
+}
+colored
+{
+    color: var(--highlight);
+}
+header
+{
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 5rem;
+    background: none;
+}
+header h1
+{
+    position: absolute;
+    left: 5rem;
+    font-size: 2.5rem;
+}
+header nav
+{
+    display: flex;
+    position: absolute;
+    right: 5rem;
+}
+header nav a
+{
+    text-decoration: none;
+    color: var(--text);
+    padding: 0 1rem;
+    transition: all 0.1s;
+}
+header nav a:hover
+{
+    cursor: pointer;
+    color: #b1b1b1;
+}
+div.hero
+{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    background-image: url('./assets/images/bg1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    flex-direction: column;
+} 
+.hero #name
+{
+    display: flex;
+    flex-direction: column;
+    padding: 15rem 0 0 10rem;
+    font-size: 2.5rem;
+    animation-delay: 0.25s;
+}
+.hero #name colored
+{
+    color: var(--highlight);
+    font-size: 8rem;
+    transform: translateY(-1.75rem);
+}
+.hero #title
+{
+    padding-left: 30rem;
+    font-size: 2.5rem;
+    transform: translateY(-4rem);
+    animation-delay: 1s;
+}
+.hero #description
+{
+    font-size: 1.5rem;
+    padding-left: 5rem;
+    animation-delay: 0.5s;
+}
+.hero #hero-btn
+{
+    height: 4rem;
+    width: 9.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background: none;
+    color: var(--highlight);
+    font-size: 1rem;
+    border: var(--highlight) solid 0.15rem;
+    border-radius: 4rem;
+    margin: 2.5rem 0 0 77.5rem;
+    font-weight: 700;
+    transition: all 0.15s;
+    animation-delay: 0.75s;
+}
+.hero #hero-btn:hover
+{
+    cursor: pointer;
+    background-color: var(--highlight);
+    color: var(--background);
+}
+
+div.about
+{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    background-image: url('./assets/images/bg4.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.about img
+{
+    position: relative;
+    height: 7.5rem;
+    width: 7.5rem;
+    filter: invert(0.8);
+}
+.about h2
+{
+    position: relative;
+    padding: 1rem 0 1rem 6rem;
+    display: flex;
+    align-items: center;
+}
+.about h2 colored
+{
+    padding-left: 0.3rem;
+}
+.about h2:first-child
+{
+    padding-top: 8rem;
+}
+.about h2:first-child img
+{
+    padding-left: 1rem;
+}
+.about h2:nth-child(2) img
+{
+    padding-left: 46rem;
+    padding-right: 1rem;
+}
+.about h2:nth-child(3) img
+{
+    padding-left: 1rem;
+}
+.about h2:nth-child(4) img
+{
+    height: 10rem;
+    width: 10rem;
+    padding-left: 40.5rem;
+    padding-right: 1rem;
+}
+div.skills
+{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-image: url('./assets/images/bg3.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.skills .tech-skills
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+.skills .tech-skills h1
+{
+    padding: 5rem 0 2rem 0;
+    font-size: 2.5rem;
+}
+.skills .tech-skills .iconContainer
+{
+    position: relative;
+    display: grid;
+    grid-template-columns: 15rem 15rem 15rem 15rem;
+}
+.progress-container
+{
+    height: 15rem;
+    width: 15rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.progress-container .circle-progress
+{
+    height: 100%;
+    width: 100%;
+    transform: rotate(-90deg); /*the ring progress will start from top*/
+}
+.progress-container .circle-progress .circle-progress-bg, .progress-container .circle-progress .circle-progress-main
+{
+    fill: none;
+    stroke-width: 1rem;
+    r: 6rem;
+    cx: 7.5rem;
+    cy: 7.5rem;
+}
+.progress-container .circle-progress .circle-progress-bg
+{
+    stroke: #aaaaaa2d;
+}
+.progress-container .circle-progress .circle-progress-main
+{
+    stroke-linecap: round;
+    stroke-dasharray: 37.68rem; /*(2 * 3.14 * 6)*/
+    stroke-dashoffset: 37.68rem; /*start empty*/
+    transition: stroke-dashoffset 2s ease;
+}
+.progress-container .progress-value
+{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.progress-container .progress-value img
+{
+    height: 4rem;
+    width: 4rem;
+}
+div.projects
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-image: url('./assets/images/bg6.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.projects h1
+{
+    padding: 5rem 0 2rem 0;
+    font-size: 2.5rem;
+}
+.projects .cards
+{
+    width: 90%;
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    justify-items: center;
+    justify-content: center;
+    row-gap: 10%;
+}
+.projects .cards .card
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    height: 14rem;
+    width: 25rem;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+.projects .cards .card img
+{
+    width: 100%;
+    height: 100%;
+}
+.projects .cards .card h1
+{
+    padding: 0 0 0.5rem 1rem;
+    font-size: 1.5rem;
+}
+.projects .cards .card h2
+{
+    font-size: 1rem;
+    padding-left: 1rem;
+}
+.projects .cards .card a
+{
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.75rem;
+    border: #fff solid 0.2rem;
+    height: auto;
+    width: 20%;
+    padding: 0.4rem;
+    text-align: center;
+    border-radius: 1rem;
+    margin: 0.5rem 0 1rem 1rem;
+    transition: all 0.2s;
+}
+.projects .cards .card a:hover
+{
+    color: #000;
+    background-color: #fff;
+}
+.projects .cards .card h2, .projects .cards .card a
+{
+    display: none;
+}
+.projects .cards .card:hover
+{
+    cursor: pointer;
+    background-size: 110%;
+    box-shadow: inset 0 -3rem 1rem #00000099;
+}
+.projects .cards .card:hover h2, .projects .cards .card:hover a
+{
+    display: block;
+}
+div.contact
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url('./assets/images/bg7.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    width: 100vw;
+}
+.contact .icons
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2rem;
+    width: 100vw;
+    height: auto;
+}
+.contact .icons a
+{
+    padding: 0 1rem;
+}
+.contact .icons a img
+{
+    height: 4rem;
+    width: 4rem;
+    filter: invert(1);
+    transition: all 0.2s;
+}
+.contact .icons a img:hover
+{
+    filter: brightness(0) saturate(100%) invert(21%) sepia(91%) saturate(3927%) hue-rotate(237deg) brightness(89%) contrast(90%);
+    transition: all 0.2s;
+}
+footer
+{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.75rem;
+    background-color: var(--background);
+    height: 5vh;
+    width: 100vw;
+}
+footer colored
+{
+    padding: 0 0.3rem;
+}
+.wave
+{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.wave svg
+{
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 10rem;
+}
+
+.wave .shape-fill
+{
+    fill: #000000;
+}
+.show
+{
+    animation-name: show;
+    animation-timing-function: ease;
+    animation-fill-mode: both;
+    animation-timeline: view(70% 5%);
+}
+.slideIn
+{
+    animation-name: slideIn;
+    animation-fill-mode: backwards;
+    animation-timing-function: ease;
+    animation-duration: 1.25s;
+}
+.fadeIn
+{
+    animation-name: fadeIn;
+    animation-fill-mode: backwards;
+    animation-timing-function: ease;
+    animation-duration: 1.25s;
+}
+.slideInRight
+{
+    animation-name: slideInRight;
+    animation-timing-function: ease;
+    animation-fill-mode: both;
+    animation-timeline: view(70% 0%); /*view(ending, starting)*/
+}
+.slideInLeft
+{
+    animation-name: slideInLeft;
+    animation-fill-mode: both;
+    animation-timing-function: ease;
+    animation-timeline: view(70% 0%);
+}
+.paralax
+{
+    animation-name: paralax;
+    animation-timing-function: ease;
+    animation-timeline: view();
+}
+.paralax-slow
+{
+    animation-name: paralax-slow;
+    animation-timing-function: ease;
+    animation-timeline: view();
+}
+.waveAnim
+{
+    animation-name: waveAnim;
+    animation-fill-mode: both;
+    animation-timeline: view(0% 20%);
+    animation-timing-function: ease;
+}
+@keyframes waveAnim
+{
+    0% {width: calc(100% + 1.3px);}
+    100% {width: calc(150% + 1.3px);}
+}
+@keyframes show
+{
+    from {transform: scale(0.3) translateY(10rem);}
+    to {transform: scale(1) translateY(0);}
+}
+@keyframes slideInRight
+{
+    from {transform: translateX(-50rem);
+            opacity: 0;}
+    to {transform: translateX(0);
+        opacity: 1;}
+}
+@keyframes slideInLeft
+{
+    from {transform: translateX(50rem);
+            opacity: 0;}
+    to {transform: translateX(0);
+        opacity: 1;}
+}
+@keyframes slideIn
+{
+    0% {transform: translateX(-50rem);
+            opacity: 0;}
+    100% {transform: translateX(0);
+            opacity: 1;}
+}
+@keyframes fadeIn
+{
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+@keyframes paralax
+{
+    0% {background-position: 50% 0;}
+    30% {background-position: 50% 20rem;}
+}
+@keyframes paralax-slow
+{
+    0% {background-position: 50% 20%;}
+    100% {background-position: 50% -50%;}
+}
