@@ -10,12 +10,12 @@ const progresses = [{name : 'html', color : '#FC490B', percent : 70},
                     {name : 'arduino', color : '#19979C', percent : 80},
                     {name : 'unity', color : '#808080', percent : 40}];
 
-const projects = [{name : 'Dictionary', desc : 'Instant meanings at your fingertips', link : 'https://www.github.com/Sutirtha9/dictionary', image : './assets/images/dictionary.png'},
-                    {name : 'Dino Game', desc : 'Jump, dodge, survive — break your record', link : 'https://www.github.com/Sutirtha9/dino-game', image : './assets/images/dino.png'},
-                    {name : 'Password Validator', desc : 'Stronger passwords, smarter security', link : 'https://www.github.com/Sutirtha9/password-validator', image : './assets/images/password-validator.png'},
-                    {name : 'Tic-Tac-Toe', desc : 'Classic battles, clean design', link : 'https://www.github.com/Sutirtha9/tictactoe', image : './assets/images/tictactoe.png'},
-                    {name : 'QR Code Generator', desc : 'Create sleek QR codes in a tap', link : 'https://www.github.com/Sutirtha9/qr-code-generator', image : './assets/images/qr-code-generator.png'},
-                    {name : 'Temperature Converter', desc : 'Fast, accurate temperature swaps', link : 'https://www.github.com/Sutirtha9/temp-converter', image : './assets/images/temp-converter.png'}];
+const projects = [{name : 'Dictionary', desc : 'Instant meanings at your fingertips', link : 'https://www.github.com/Sutirtha9/dictionary', image : './assets/images/dictionary.PNG'},
+                    {name : 'Dino Game', desc : 'Jump, dodge, survive — break your record', link : 'https://www.github.com/Sutirtha9/dino-game', image : './assets/images/dino.PNG'},
+                    {name : 'Password Validator', desc : 'Stronger passwords, smarter security', link : 'https://www.github.com/Sutirtha9/password-validator', image : './assets/images/password-validator.PNG'},
+                    {name : 'Tic-Tac-Toe', desc : 'Classic battles, clean design', link : 'https://www.github.com/Sutirtha9/tictactoe', image : './assets/images/tictactoe.PNG'},
+                    {name : 'QR Code Generator', desc : 'Create sleek QR codes in a tap', link : 'https://www.github.com/Sutirtha9/qr-code-generator', image : './assets/images/qr-code-generator.PNG'},
+                    {name : 'Temperature Converter', desc : 'Fast, accurate temperature swaps', link : 'https://www.github.com/Sutirtha9/temp-converter', image : './assets/images/temp-converter.PNG'}];
 
 projects.forEach(e =>
 {
